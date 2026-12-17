@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Floppy ears frame a broad, front-facing muzzle. -->
+    <path android:fillColor="#E3A578" android:pathData="M46,34 C41,30 37,32 34,37 L26,52 C23,58 25,62 29,63 C34,65 38,59 41,52 Z M62,34 C67,30 71,32 74,37 L82,52 C85,58 83,62 79,63 C74,65 70,59 67,52 Z"/>
+    <path android:fillColor="#FFF1D9" android:pathData="M54,31 C42,31 37,38 37,49 L37,56 C37,63 41,67 47,67 Q54,71 61,67 C67,67 71,63 71,56 L71,49 C71,38 66,31 54,31 Z"/>
+    <path android:fillColor="#332B48" android:pathData="M44,47.6 a2.1,2.5 0,1 0,4.2,0 a2.1,2.5 0,1 0,-4.2,0 M59.8,47.6 a2.1,2.5 0,1 0,4.2,0 a2.1,2.5 0,1 0,-4.2,0 M50,54 Q54,52 58,54 C59,56 56,59 54,59 C52,59 49,56 50,54 Z"/>
+    <!-- A tilted envelope disappears under the dog's bite. -->
+    <path android:fillColor="#FFAE89" android:strokeColor="#332B48" android:strokeWidth="1.8" android:strokeLineJoin="round" android:pathData="M39,63 L68,59 Q70,58.8 70.3,61 L72.1,75 Q72.3,77 70.2,77.3 L41,81.2 Q39,81.4 38.7,79.3 L36.9,65.5 Q36.6,63.4 39,63 Z"/>
+    <path android:strokeColor="#51374B" android:strokeWidth="1.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M38.5,64.4 L52.6,71.6 Q54.5,72.7 56.2,71.1 L68.7,60.7"/>
+    <path android:fillColor="#FFF1D9" android:pathData="M47,59 Q50,57 54,59 Q57,56 61,58 C61,62 59,64 56.5,64 Q54,64 53.4,62.6 C50,65.5 46.8,63 47,59 Z"/>
+</vector>

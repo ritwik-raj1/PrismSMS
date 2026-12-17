@@ -1,0 +1,33 @@
+<resources>
+    <style name="PrismWhite" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item><item name="android:colorAccent">#51449C</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PrismDark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item><item name="android:colorAccent">#BEADFF</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PrismAmoled" parent="PrismDark">
+        <item name="android:colorAccent">#F2F2F2</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+    <style name="PrismReminderLight" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorAccent">#51449C</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PrismReminderDark" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorAccent">#BEADFF</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PrismReminderAmoled" parent="PrismReminderDark">
+        <item name="android:colorAccent">#F2F2F2</item>
+    </style>
+</resources>

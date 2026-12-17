@@ -1,0 +1,7 @@
+<resources>
+    <integer name="transition_ms">320</integer>
+    <style name="MessageMenuMotion">
+        <item name="android:windowEnterAnimation">@anim/menu_enter</item>
+        <item name="android:windowExitAnimation">@anim/menu_exit</item>
+    </style>
+</resources>
